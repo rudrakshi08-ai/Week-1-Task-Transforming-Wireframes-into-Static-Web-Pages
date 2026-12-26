@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale properly on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Simple Website</title>
+  <!-- Connects this HTML file to the CSS file -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- 1. HEADER: Logo and Navigation Links -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#" class="logo">MyBrand</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. MAIN CONTENT -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Simple Web Page from a Wireframe</h1>
+        <p>This clean static website uses basic HTML5 tags and simple CSS Flexbox to work on desktop and mobile screens.</p>
+        <a href="#features" class="btn">Learn More</a>
+      </div>
+    </section>
+
+    <!-- Three Feature Cards Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Features</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Clean HTML</h3>
+            <p>Uses clear tags like header, nav, main, section, article, aside, and footer.</p>
+          </article>
+
+          <article class="card">
+            <h3>Easy CSS</h3>
+            <p>Uses simple colors, spacing, and Flexbox so the code is easy to read and edit.</p>
+          </article>
+
+          <article class="card">
+            <h3>Mobile Friendly</h3>
+            <p>Uses one simple media query so boxes stack nicely on smaller screens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About + Sidebar Section -->
+    <section id="about" class="section light-bg">
+      <div class="container split">
+        <article class="about-main">
+          <h2>About This Project</h2>
+          <p>First, I looked at the wireframe and split it into simple sections: top header, hero banner, 3 cards, about section with a sidebar, and footer.</p>
+          <p>Then I wrote the HTML structure first and added CSS styles for layout, colors, and mobile screens.</p>
+        </article>
+
+        <aside class="sidebar">
+          <h3>Quick Info</h3>
+          <ul>
+            <li>HTML5 semantic tags</li>
+            <li>CSS3 Flexbox layout</li>
+            <li>Responsive media query</li>
+            <li>No JavaScript needed</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Simple Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <form class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 3. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 MyBrand. Week 1 HTML &amp; CSS Task.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
